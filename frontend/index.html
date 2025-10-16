@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radar Descarboniza - Calculadora</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>🌍 Radar Descarboniza</h1>
+  <p>Calculadora de Pegada de Carbono Empresarial</p>
+</header>
+
+<main>
+  <form id="carbonForm">
+    <label>⚡ Energia (kWh/mês)</label>
+    <input type="number" id="energy" placeholder="Ex: 1200">
+
+    <label>🚚 Combustível (litros/mês)</label>
+    <input type="number" id="fuel" placeholder="Ex: 350">
+
+    <label>✈️ Viagens corporativas (km/mês)</label>
+    <input type="number" id="travel" placeholder="Ex: 800">
+
+    <label>🗑️ Resíduos (kg/mês)</label>
+    <input type="number" id="waste" placeholder="Ex: 150">
+
+    <label>💧 Água (m³/mês)</label>
+    <input type="number" id="water" placeholder="Ex: 40">
+
+    <div class="buttons">
+  <button type="submit" id="calcBtn">Calcular</button>
+  <button type="button" id="clearBtn" class="secondary">Limpar</button>
+  <button type="button" id="dashboardBtn">📈 Ver Dashboard ESG</button>
+</div>
+
+  </form>
+
+  <section id="results" class="hidden">
+    <h3>📊 Resultados</h3>
+    <ul id="resultsList"></ul>
+    <canvas id="emissionChart"></canvas>
+    <h2 id="totalEmission"></h2>
+    <div class="buttons">
+      <button id="exportBtn">📄 Gerar PDF</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Radar Descarboniza — LLN Automações Digitais</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
